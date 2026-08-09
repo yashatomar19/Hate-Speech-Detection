@@ -78,3 +78,77 @@ Hinglish + Emoji/
 ├── Bert + Our CNN/
 ├── ML/
 └── Mdberta-v3/
+
+### Project Structure
+Hate-Speech-Detection/
+│
+├── Davidson/
+│   │
+│   ├── Bert + Our CNN/
+│   │   ├── Classification Report.jpeg
+│   │   ├── Davidson dataset.csv
+│   │   ├── Davidson-Bert + Our CNN Self Attention.ipynb
+│   │   └── Live_Inference.ipynb
+│   │
+│   ├── ML/
+│   │   ├── Davidson - ML.ipynb
+│   │   ├── Davidson dataset.csv
+│   │   ├── Logistic Regression.jpeg
+│   │   ├── Naive Bayes.jpeg
+│   │   ├── SVM.jpeg
+│   │   ├── Decision Tree.jpeg
+│   │   ├── XG Boost.jpeg
+│   │   └── Best Final XG Boost.jpeg
+│   │
+│   └── Mdberta-v3/
+│       ├── Davidson-Mdberta-v3.ipynb
+│       ├── Davidson_dataset.csv
+│       └── Classification Report.jpeg
+│
+├── Hinglish/
+│   │
+│   ├── Bert + CNN/
+│   │   ├── bert-cnn-davidson-hinglish-dataset-final (74.59%).ipynb
+│   │   ├── hinglish_dataset_final.csv
+│   │   └── WhatsApp Image 2026-05-05 at 16.29.12 (1).jpeg
+│   │
+│   ├── Bert + Our CNN/
+│   │   ├── Hinglish - Bert + Our CNN.ipynb
+│   │   ├── hinglish_dataset_final.csv
+│   │   └── Classification.jpeg
+│   │
+│   ├── ML/
+│   │   ├── Hinglish - ML.ipynb
+│   │   ├── hinglish_dataset_final.csv
+│   │   └── Classification Report.jpeg
+│   │
+│   └── Mdberta-v3/
+│       ├── Hinglish - Mdberta-v3.ipynb
+│       ├── hinglish_dataset_final.csv
+│       └── Classification Report.jpeg
+│
+├── Hinglish + Emoji/
+│   │
+│   ├── Bert + CNN/
+│   │   ├── Hinglish with Emoji - Bert + CNN.ipynb
+│   │   ├── hinglish dataset hate speech.xlsx
+│   │   └── Classification Report.jpeg
+│   │
+│   ├── Bert + Our CNN/
+│   │   ├── Hinglish With Emoji - Mdberta-v3.ipynb
+│   │   ├── hinglish dataset hate speech.xlsx
+│   │   └── Classification Report.jpeg
+│   │
+│   ├── ML/
+│   │   ├── Hinglish With Emoji - ML.ipynb
+│   │   ├── hinglish dataset hate speech.xlsx
+│   │   └── Classification Report.jpeg
+│   │
+│   └── Mdberta-v3/
+│       ├── Hinglish With Emoji - Mdberta-v3.ipynb
+│       ├── hinglish dataset hate speech.xlsx
+│       └── Classification Report.jpeg
+│
+├── Minor Project Result Table .docx
+├── .gitignore
+└── README.md
